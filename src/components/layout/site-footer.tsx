@@ -33,11 +33,13 @@ export function SiteFooter() {
             <div>
               <h3 className="font-semibold text-foreground">Services</h3>
               <ul className="mt-4 space-y-2">
-                <li><Link href="/services#cleanup" className="text-sm text-muted-foreground hover:text-primary">Industrial Cleanup</Link></li>
-                <li><Link href="/services#removal" className="text-sm text-muted-foreground hover:text-primary">Machine Removal</Link></li>
-                <li><Link href="/services#trenching" className="text-sm text-muted-foreground hover:text-primary">Trenching</Link></li>
-                <li><Link href="/services#renovations" className="text-sm text-muted-foreground hover:text-primary">Facility Renovations</Link></li>
-                <li><Link href="/services#coordination" className="text-sm text-muted-foreground hover:text-primary">Project Support</Link></li>
+                <li><Link href="/industrial-cleanup" className="text-sm text-muted-foreground hover:text-primary">Industrial Cleanup</Link></li>
+                <li><Link href="/machine-removal" className="text-sm text-muted-foreground hover:text-primary">Machine Removal</Link></li>
+                <li><Link href="/industrial-trenching" className="text-sm text-muted-foreground hover:text-primary">Trenching</Link></li>
+                <li><Link href="/facility-modifications" className="text-sm text-muted-foreground hover:text-primary">Facility Renovations</Link></li>
+                <li><Link href="/equipment-disposal" className="text-sm text-muted-foreground hover:text-primary">Equipment Disposal</Link></li>
+                <li><Link href="/emergency-industrial-support" className="text-sm text-muted-foreground hover:text-primary">Emergency Support</Link></li>
+                <li><Link href="/government-services" className="text-sm text-muted-foreground hover:text-primary">Government Services</Link></li>
               </ul>
             </div>
             <div>

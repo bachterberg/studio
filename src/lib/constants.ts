@@ -9,6 +9,7 @@ export const NAV_LINKS = [
   { name: 'Services', href: '/services' },
   { name: 'Industries', href: '/industries' },
   { name: 'About', href: '/about' },
+  { name: 'Government', href: '/government-services'},
   { name: 'AI Finder', href: '/ai-service-finder' },
   { name: 'Contact', href: '/contact' },
 ];

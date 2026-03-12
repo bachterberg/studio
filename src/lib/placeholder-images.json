@@ -137,6 +137,18 @@
       "description": "Emergency support vehicle arriving at an industrial site.",
       "imageUrl": "https://picsum.photos/seed/emergency-truck/1200/600",
       "imageHint": "emergency truck"
+    },
+    {
+      "id": "government-hero",
+      "description": "American flag waving in front of an industrial facility.",
+      "imageUrl": "https://picsum.photos/seed/government-building/1200/800",
+      "imageHint": "government building"
+    },
+    {
+      "id": "demolition",
+      "description": "Structural demolition of a large industrial building.",
+      "imageUrl": "https://picsum.photos/seed/building-demolition/600/800",
+      "imageHint": "building demolition"
     }
   ]
 }
