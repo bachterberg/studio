@@ -2,99 +2,99 @@
   "placeholderImages": [
     {
       "id": "hero-home",
-      "description": "A large, modern industrial factory interior.",
+      "description": "A large, modern industrial factory interior with high ceilings and machinery.",
       "imageUrl": "https://picsum.photos/seed/1/1920/1080",
       "imageHint": "industrial factory"
     },
     {
       "id": "cleanup",
-      "description": "Workers in hazmat suits cleaning an industrial site.",
+      "description": "A team in protective gear conducting an industrial cleaning operation inside a factory.",
       "imageUrl": "https://picsum.photos/seed/2/600/400",
-      "imageHint": "industrial cleanup"
+      "imageHint": "industrial cleaning"
     },
     {
       "id": "removal",
-      "description": "A crane lifting a large piece of machinery.",
+      "description": "A large yellow crane carefully lifting heavy machinery out of a building.",
       "imageUrl": "https://picsum.photos/seed/3/600/400",
-      "imageHint": "machine removal"
+      "imageHint": "crane lifting"
     },
     {
       "id": "trenching",
-      "description": "An excavator digging a trench for utility lines.",
+      "description": "An excavator digging a deep trench for utility lines on an industrial site.",
       "imageUrl": "https://picsum.photos/seed/4/600/400",
-      "imageHint": "industrial trenching"
+      "imageHint": "excavator trenching"
     },
     {
       "id": "renovations",
-      "description": "The interior of a facility undergoing renovation.",
+      "description": "The interior of a large warehouse during construction, with steel beams and unfinished walls.",
       "imageUrl": "https://picsum.photos/seed/5/600/400",
-      "imageHint": "facility renovation"
+      "imageHint": "factory construction"
     },
     {
       "id": "coordination",
-      "description": "Engineers reviewing blueprints at a construction site.",
+      "description": "Two engineers in hard hats reviewing blueprints on a tablet at an industrial site.",
       "imageUrl": "https://picsum.photos/seed/6/600/400",
-      "imageHint": "industrial project"
+      "imageHint": "engineers blueprints"
     },
     {
       "id": "emergency",
-      "description": "Emergency lights flashing inside an industrial plant.",
+      "description": "A red emergency alarm light flashing in an industrial hallway.",
       "imageUrl": "https://picsum.photos/seed/7/600/400",
-      "imageHint": "emergency response"
+      "imageHint": "factory alarm"
     },
     {
       "id": "automotive",
-      "description": "A modern car assembly line.",
+      "description": "Robotic arms working on car bodies on an automotive factory assembly line.",
       "imageUrl": "https://picsum.photos/seed/8/400/400",
-      "imageHint": "automotive manufacturing"
+      "imageHint": "automotive factory"
     },
     {
       "id": "manufacturing",
-      "description": "A bustling industrial manufacturing floor.",
+      "description": "Close-up of complex, heavy-duty factory equipment in operation.",
       "imageUrl": "https://picsum.photos/seed/9/400/400",
-      "imageHint": "industrial manufacturing"
+      "imageHint": "factory equipment"
     },
     {
       "id": "warehousing",
-      "description": "A large, modern warehouse with tall shelves.",
+      "description": "A vast, well-lit warehouse interior with tall shelves stacked with boxes.",
       "imageUrl": "https://picsum.photos/seed/10/400/400",
-      "imageHint": "warehouse"
+      "imageHint": "warehouse interior"
     },
     {
       "id": "energy",
-      "description": "High-voltage power lines against a sunset.",
+      "description": "An industrial power plant with smoke stacks against a clear blue sky.",
       "imageUrl": "https://picsum.photos/seed/11/400/400",
-      "imageHint": "power lines"
+      "imageHint": "power plant"
     },
     {
       "id": "chemical",
-      "description": "A complex network of pipes at a chemical plant.",
+      "description": "A complex network of reflective pipes and valves at a chemical factory.",
       "imageUrl": "https://picsum.photos/seed/12/400/400",
-      "imageHint": "chemical plant"
+      "imageHint": "chemical factory"
     },
     {
       "id": "contractors",
-      "description": "Construction workers on a large industrial project site.",
+      "description": "A group of construction workers in safety vests and hard hats on a job site.",
       "imageUrl": "https://picsum.photos/seed/13/400/400",
-      "imageHint": "construction site"
+      "imageHint": "construction workers"
     },
     {
       "id": "service-area",
-      "description": "A map of the southeastern United States.",
+      "description": "A stylized map focusing on the southeastern United States.",
       "imageUrl": "https://picsum.photos/seed/14/1200/400",
-      "imageHint": "southeast map"
+      "imageHint": "USA map"
     },
     {
       "id": "about-hero",
-      "description": "A team of industrial workers looking confident.",
+      "description": "A diverse team of confident factory workers in uniform standing together.",
       "imageUrl": "https://picsum.photos/seed/15/1920/600",
-      "imageHint": "industrial team"
+      "imageHint": "factory workers"
     },
     {
       "id": "contact-hero",
-      "description": "A close-up of a hand using a two-way radio.",
+      "description": "A close-up of a person's hand holding and using a black two-way radio.",
       "imageUrl": "https://picsum.photos/seed/16/1920/500",
-      "imageHint": "industrial communication"
+      "imageHint": "hand radio"
     }
   ]
 }
