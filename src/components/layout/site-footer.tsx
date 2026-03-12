@@ -12,7 +12,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <Link href="/" className="block w-48">
-              <Logo className="w-full h-40" />
+              <Logo className="w-full h-20" />
             </Link>
             <p className="mt-4 text-sm text-muted-foreground">{TAGLINE}</p>
           </div>

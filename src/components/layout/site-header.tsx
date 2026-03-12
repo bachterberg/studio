@@ -30,13 +30,13 @@ export function SiteHeader() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 w-full border-b border-transparent transition-all duration-300',
-        isScrolled ? 'border-border bg-background/80 backdrop-blur-sm' : 'bg-transparent'
+        'sticky top-0 z-50 w-full border-b transition-all duration-300',
+        isScrolled ? 'border-border bg-background/80 backdrop-blur-sm' : 'bg-background'
       )}
     >
       <div className="container mx-auto flex h-20 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Logo className="h-32" />
+          <Logo className="h-16" />
         </Link>
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
           <Main_Nav onLinkClick={() => {}} />
@@ -61,7 +61,7 @@ export function SiteHeader() {
               </SheetTrigger>
               <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center space-x-2">
-                  <Logo className="h-32" />
+                  <Logo className="h-16" />
                 </Link>
                 <div className="mt-8 flex flex-col space-y-4">
                   <Main_Nav onLinkClick={() => setMobileMenuOpen(false)} isMobile />
