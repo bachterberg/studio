@@ -9,7 +9,7 @@ export const Logo = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <div ref={ref} className={cn('relative w-40 h-10', className)} {...props}>
     <Image
-        src="/logo.png"
+        src="/images/logo.png"
         alt={`${COMPANY_NAME} logo`}
         fill
         className="object-contain"

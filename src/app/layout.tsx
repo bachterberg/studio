@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   metadataBase: new URL('https://www.level3industrial.com'),
   icons: {
-    icon: '/logo.png',
+    icon: '/images/logo.png',
   },
 };
 
