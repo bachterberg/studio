@@ -43,6 +43,12 @@
       "imageHint": "factory alarm"
     },
     {
+      "id": "disposal",
+      "description": "A pile of scrap metal from disposed industrial equipment.",
+      "imageUrl": "https://picsum.photos/seed/scrap-metal-pile/600/400",
+      "imageHint": "scrap metal"
+    },
+    {
       "id": "automotive",
       "description": "Robotic arms working on car bodies on an automotive factory assembly line.",
       "imageUrl": "https://picsum.photos/seed/automotive-factory/400/400",
@@ -95,6 +101,42 @@
       "description": "A close-up of a person's hand holding and using a black two-way radio.",
       "imageUrl": "https://picsum.photos/seed/hand-radio/1920/500",
       "imageHint": "hand radio"
+    },
+    {
+      "id": "industrial-trenching-hero",
+      "description": "Wide shot of an excavator digging a long trench at an industrial construction site.",
+      "imageUrl": "https://picsum.photos/seed/trenching-wide/1920/500",
+      "imageHint": "excavator trenching"
+    },
+    {
+      "id": "machine-removal-hero",
+      "description": "A heavy-duty crane lifting a large piece of industrial machinery from a factory floor.",
+      "imageUrl": "https://picsum.photos/seed/crane-factory/1920/500",
+      "imageHint": "crane factory"
+    },
+    {
+      "id": "industrial-cleanup-hero",
+      "description": "A team in full hazmat suits performing a cleanup in a large industrial facility.",
+      "imageUrl": "https://picsum.photos/seed/hazmat-cleanup/1920/500",
+      "imageHint": "hazmat cleanup"
+    },
+    {
+      "id": "facility-modifications-hero",
+      "description": "The interior of a massive warehouse undergoing renovation, with scaffolding and exposed structures.",
+      "imageUrl": "https://picsum.photos/seed/warehouse-renovation/1920/500",
+      "imageHint": "warehouse renovation"
+    },
+    {
+      "id": "equipment-disposal-hero",
+      "description": "A large pile of scrap metal and discarded industrial equipment at a recycling facility.",
+      "imageUrl": "https://picsum.photos/seed/scrap-metal/1920/500",
+      "imageHint": "scrap metal"
+    },
+    {
+      "id": "emergency-industrial-support-hero",
+      "description": "A service truck with flashing lights arriving at an industrial plant at night.",
+      "imageUrl": "https://picsum.photos/seed/emergency-truck/1920/500",
+      "imageHint": "emergency truck"
     }
   ]
 }
