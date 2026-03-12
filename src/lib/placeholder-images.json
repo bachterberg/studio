@@ -3,139 +3,139 @@
     {
       "id": "hero-home",
       "description": "A large, modern industrial factory interior with high ceilings and machinery.",
-      "imageUrl": "https://picsum.photos/seed/industrial-factory/1920/1080",
+      "imageUrl": "/images/hero-home.jpg",
       "imageHint": "industrial factory"
     },
     {
       "id": "cleanup",
-      "description": "A team in protective gear conducting an industrial cleaning operation inside a factory.",
-      "imageUrl": "https://picsum.photos/seed/industrial-cleaning/600/400",
+      "description": "Team in protective gear performing industrial cleanup in a factory.",
+      "imageUrl": "/images/cleanup.jpg",
       "imageHint": "industrial cleaning"
     },
     {
       "id": "removal",
-      "description": "A large yellow crane carefully lifting heavy machinery out of a building.",
-      "imageUrl": "https://picsum.photos/seed/crane-lifting/600/400",
+      "description": "Crane lifting heavy machinery for industrial removal.",
+      "imageUrl": "/images/removal.jpg",
       "imageHint": "crane lifting"
     },
     {
       "id": "trenching",
-      "description": "An excavator digging a deep trench for utility lines on an industrial site.",
-      "imageUrl": "https://picsum.photos/seed/excavator-trenching/600/400",
+      "description": "Excavator digging a trench for industrial utility lines.",
+      "imageUrl": "/images/trenching.jpg",
       "imageHint": "excavator trenching"
     },
     {
       "id": "renovations",
-      "description": "The interior of a large warehouse during construction, with steel beams and unfinished walls.",
-      "imageUrl": "https://picsum.photos/seed/factory-construction/600/400",
+      "description": "Industrial facility renovation in progress, showing steel beams.",
+      "imageUrl": "/images/renovations.jpg",
       "imageHint": "factory construction"
     },
     {
       "id": "coordination",
-      "description": "Two engineers in hard hats reviewing blueprints on a tablet at an industrial site.",
-      "imageUrl": "https://picsum.photos/seed/engineers-blueprints/600/400",
+      "description": "Engineers in hard hats coordinating an industrial project.",
+      "imageUrl": "/images/coordination.jpg",
       "imageHint": "engineers blueprints"
     },
     {
       "id": "emergency",
-      "description": "A red emergency alarm light flashing in an industrial hallway.",
-      "imageUrl": "https://picsum.photos/seed/factory-alarm/600/400",
+      "description": "Emergency response light in an industrial facility.",
+      "imageUrl": "/images/emergency.jpg",
       "imageHint": "factory alarm"
     },
     {
       "id": "disposal",
-      "description": "A pile of scrap metal from disposed industrial equipment.",
-      "imageUrl": "https://picsum.photos/seed/scrap-metal-pile/600/400",
+      "description": "Scrap metal from industrial equipment disposal.",
+      "imageUrl": "/images/disposal.jpg",
       "imageHint": "scrap metal"
     },
     {
       "id": "automotive",
-      "description": "Robotic arms working on car bodies on an automotive factory assembly line.",
-      "imageUrl": "https://picsum.photos/seed/automotive-factory/400/400",
+      "description": "Automotive manufacturing assembly line with robotic arms.",
+      "imageUrl": "/images/automotive.jpg",
       "imageHint": "automotive factory"
     },
     {
       "id": "manufacturing",
-      "description": "Close-up of complex, heavy-duty factory equipment in operation.",
-      "imageUrl": "https://picsum.photos/seed/factory-equipment/400/400",
+      "description": "Heavy-duty equipment in an industrial manufacturing plant.",
+      "imageUrl": "/images/manufacturing.jpg",
       "imageHint": "factory equipment"
     },
     {
       "id": "warehousing",
-      "description": "A vast, well-lit warehouse interior with tall shelves stacked with boxes.",
-      "imageUrl": "https://picsum.photos/seed/warehouse-interior/400/400",
+      "description": "Interior of a large, organized distribution warehouse.",
+      "imageUrl": "/images/warehousing.jpg",
       "imageHint": "warehouse interior"
     },
     {
       "id": "energy",
-      "description": "An industrial power plant with smoke stacks against a clear blue sky.",
-      "imageUrl": "https://picsum.photos/seed/power-plant/400/400",
+      "description": "Energy facility with power plant infrastructure.",
+      "imageUrl": "/images/energy.jpg",
       "imageHint": "power plant"
     },
     {
       "id": "chemical",
-      "description": "A complex network of reflective pipes and valves at a chemical factory.",
-      "imageUrl": "https://picsum.photos/seed/chemical-factory/400/400",
+      "description": "Pipes and valves at a chemical processing plant.",
+      "imageUrl": "/images/chemical.jpg",
       "imageHint": "chemical factory"
     },
     {
       "id": "contractors",
-      "description": "A group of construction workers in safety vests and hard hats on a job site.",
-      "imageUrl": "https://picsum.photos/seed/construction-workers/400/400",
+      "description": "Industrial contractors collaborating on a construction site.",
+      "imageUrl": "/images/contractors.jpg",
       "imageHint": "construction workers"
     },
     {
       "id": "service-area",
-      "description": "A stylized map focusing on the southeastern United States.",
-      "imageUrl": "https://picsum.photos/seed/usa-map/1200/400",
+      "description": "Map of the southeastern United States service area.",
+      "imageUrl": "/images/service-area.jpg",
       "imageHint": "USA map"
     },
     {
       "id": "about-hero",
-      "description": "A diverse team of confident factory workers in uniform standing together.",
-      "imageUrl": "https://picsum.photos/seed/factory-workers/1920/600",
+      "description": "Team of industrial workers in uniform.",
+      "imageUrl": "/images/about-hero.jpg",
       "imageHint": "factory workers"
     },
     {
       "id": "contact-hero",
-      "description": "A close-up of a person's hand holding and using a black two-way radio.",
-      "imageUrl": "https://picsum.photos/seed/hand-radio/1920/500",
+      "description": "Hand holding a two-way radio for industrial communication.",
+      "imageUrl": "/images/contact-hero.jpg",
       "imageHint": "hand radio"
     },
     {
       "id": "industrial-trenching-hero",
-      "description": "Wide shot of an excavator digging a long trench at an industrial construction site.",
-      "imageUrl": "https://picsum.photos/seed/trenching-wide/1920/500",
+      "description": "Excavator performing industrial trenching on a large scale.",
+      "imageUrl": "/images/industrial-trenching-hero.jpg",
       "imageHint": "excavator trenching"
     },
     {
       "id": "machine-removal-hero",
-      "description": "A heavy-duty crane lifting a large piece of industrial machinery from a factory floor.",
-      "imageUrl": "https://picsum.photos/seed/crane-factory/1920/500",
+      "description": "Crane executing heavy machine removal from a factory.",
+      "imageUrl": "/images/machine-removal-hero.jpg",
       "imageHint": "crane factory"
     },
     {
       "id": "industrial-cleanup-hero",
-      "description": "A team in full hazmat suits performing a cleanup in a large industrial facility.",
-      "imageUrl": "https://picsum.photos/seed/hazmat-cleanup/1920/500",
+      "description": "Hazmat team conducting an industrial cleanup.",
+      "imageUrl": "/images/industrial-cleanup-hero.jpg",
       "imageHint": "hazmat cleanup"
     },
     {
       "id": "facility-modifications-hero",
-      "description": "The interior of a massive warehouse undergoing renovation, with scaffolding and exposed structures.",
-      "imageUrl": "https://picsum.photos/seed/warehouse-renovation/1920/500",
+      "description": "Large-scale facility modification and renovation project.",
+      "imageUrl": "/images/facility-modifications-hero.jpg",
       "imageHint": "warehouse renovation"
     },
     {
       "id": "equipment-disposal-hero",
-      "description": "A large pile of scrap metal and discarded industrial equipment at a recycling facility.",
-      "imageUrl": "https://picsum.photos/seed/scrap-metal/1920/500",
+      "description": "Industrial equipment prepared for disposal and recycling.",
+      "imageUrl": "/images/equipment-disposal-hero.jpg",
       "imageHint": "scrap metal"
     },
     {
       "id": "emergency-industrial-support-hero",
-      "description": "A service truck with flashing lights arriving at an industrial plant at night.",
-      "imageUrl": "https://picsum.photos/seed/emergency-truck/1920/500",
+      "description": "Emergency support vehicle arriving at an industrial site.",
+      "imageUrl": "/images/emergency-industrial-support-hero.jpg",
       "imageHint": "emergency truck"
     }
   ]
