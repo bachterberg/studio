@@ -1,26 +1,20 @@
 import * as React from 'react';
+import Image from 'next/image';
+import { cn } from '@/lib/utils';
 
 export const Logo = React.forwardRef<
-  SVGSVGElement,
-  React.SVGProps<SVGSVGElement>
+  HTMLDivElement,
+  { className?: string }
 >(({ className, ...props }, ref) => (
-  <svg
-    ref={ref}
-    viewBox="0 0 250 40"
-    className={className}
-    {...props}
-    aria-label="Level 3 Industrial Logo"
-  >
-    <text
-      x="50%"
-      y="50%"
-      dominantBaseline="middle"
-      textAnchor="middle"
-      className="font-headline text-[20px] font-bold"
-    >
-      <tspan className="fill-primary">LEVEL 3</tspan>
-      <tspan className="fill-foreground"> INDUSTRIAL</tspan>
-    </text>
-  </svg>
+  <div ref={ref} className={cn('relative aspect-[250/40]', className)} {...props}>
+    <Image
+      src="/logo.png"
+      alt="Level 3 Industrial Logo"
+      fill
+      style={{ objectFit: 'contain', objectPosition: 'left' }}
+      priority
+      sizes="200px"
+    />
+  </div>
 ));
 Logo.displayName = 'Logo';
