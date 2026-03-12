@@ -36,7 +36,7 @@ export function SiteHeader() {
     >
       <div className="container mx-auto flex h-20 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
-          <Logo className="h-8" />
+          <Logo className="h-16" />
         </Link>
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
           <Main_Nav onLinkClick={() => {}} />
@@ -61,7 +61,7 @@ export function SiteHeader() {
               </SheetTrigger>
               <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center space-x-2">
-                  <Logo className="h-8" />
+                  <Logo className="h-16" />
                 </Link>
                 <div className="mt-8 flex flex-col space-y-4">
                   <Main_Nav onLinkClick={() => setMobileMenuOpen(false)} isMobile />
