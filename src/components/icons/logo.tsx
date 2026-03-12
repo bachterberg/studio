@@ -6,8 +6,8 @@ export const Logo = React.forwardRef<
   HTMLDivElement,
   { className?: string }
 >(({ className, ...props }, ref) => (
-  <div ref={ref} className={cn(className)} {...props}>
-    <span className="font-headline text-xl font-bold tracking-tight text-foreground whitespace-nowrap">{COMPANY_NAME}</span>
+  <div ref={ref} className={cn('font-headline text-2xl font-bold tracking-tight', className)} {...props}>
+    {COMPANY_NAME}
   </div>
 ));
 Logo.displayName = 'Logo';
