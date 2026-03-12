@@ -1,0 +1,7 @@
+<svg width="200" height="40" viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 0 H200 V40 H0 Z" fill="transparent"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" fill="white">
+    <tspan fill="#B81414">LEVEL 3</tspan>
+    <tspan> INDUSTRIAL</tspan>
+  </text>
+</svg>
