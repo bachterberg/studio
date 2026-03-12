@@ -35,6 +35,9 @@ export const metadata: Metadata = {
     images: ['https://www.level3industrial.com/og-image.jpg'],
   },
   metadataBase: new URL('https://www.level3industrial.com'),
+  icons: {
+    icon: '/logo.png',
+  },
 };
 
 export const viewport: Viewport = {
