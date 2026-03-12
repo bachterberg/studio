@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: COMPANY_NAME,
     images: [
       {
-        url: 'https://www.level3industrial.com/og-image.jpg',
+        url: '/images/logo.png',
         width: 1200,
         height: 630,
       },
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${COMPANY_NAME} | ${TAGLINE}`,
     description: 'Rapid-response industrial support for manufacturing plants, warehouses, and industrial facilities.',
-    images: ['https://www.level3industrial.com/og-image.jpg'],
+    images: ['/images/logo.png'],
   },
   metadataBase: new URL('https://www.level3industrial.com'),
   icons: {
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#241E1F',
+  themeColor: '#FFFFFF',
 };
 
 
@@ -51,7 +51,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

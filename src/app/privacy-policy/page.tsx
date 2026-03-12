@@ -18,7 +18,7 @@ export default function PrivacyPolicyPage() {
             <p className="mt-4 text-muted-foreground">Last Updated: {new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</p>
           </header>
           
-          <main className="mt-12 prose prose-invert prose-headings:font-headline prose-headings:text-foreground prose-a:text-primary max-w-none">
+          <main className="mt-12 prose prose-headings:font-headline prose-headings:text-foreground prose-a:text-primary max-w-none">
             <p>
               {COMPANY_NAME} ("we", "us", or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.
             </p>
